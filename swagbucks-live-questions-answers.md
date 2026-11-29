@@ -93717,3 +93717,15 @@
 - [x] Eyestalk
 - [ ] Cutter Claw
 - [ ] Front leg
+
+#### Which delivery company once asked "What can Brown do for you?"
+
+- [ ] FedEx
+- [x] UPS
+- [ ] DHL
+
+#### In Japan, what gesture is used as a show of respect and a greeting?
+
+- [x] Bow
+- [ ] Thumbs up
+- [ ] Peace Sign
