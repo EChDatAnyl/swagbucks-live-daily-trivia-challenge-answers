@@ -44214,7 +44214,7 @@
 - [ ] Rosalynn Carter
 - [ ] Barbara Bush
 
-#### Which Amendment gave women the right to vote in American?
+#### Which Amendment gave women the right to vote in America?
 
 - [ ] 1st
 - [x] 19th
@@ -93729,3 +93729,81 @@
 - [x] Bow
 - [ ] Thumbs up
 - [ ] Peace Sign
+
+#### What was the first televised event broadcast coast-to-coast in color?
+
+- [ ] World Series
+- [x] Tournament of Roses Parade
+- [ ] Wonderful World of Disney
+
+#### Which European capital is known as the "City of Light"
+
+- [ ] Cleveland
+- [ ] Boston
+- [x] Paris
+
+#### A-1 Sauce is primarily for use on:
+
+- [ ] Milkshakes
+- [x] Steaks
+- [ ] Pancakes
+
+#### What is the term for shopping to improve your mood?
+
+- [x] Retail Therapy
+- [ ] Happy Spending
+- [ ] Baggin' It
+
+#### In which of the following mall stores can you get your ears pierced?
+
+- [ ] Successories
+- [ ] Banana Republic
+- [x] Clarie's
+
+#### What is Williams-Sonoma known for selling?
+
+- [ ] Pet Food
+- [x] Kitchen Goods
+- [ ] Auto Parts
+
+#### Where would you go to buy a Poang chair or Billy Bookcase?
+
+- [ ] West Elm
+- [ ] Z Gallerie
+- [x] Ikea
+
+#### What color light does Kmart use for surprise flash sales?
+
+- [x] Blue
+- [ ] Yellow
+- [ ] Green
+
+#### Geoffrey the Giraffe is the mascot for which toy store chain?
+
+- [ ] Kay Bee
+- [x] Toys "R" Us
+- [ ] FAO Schwarz
+
+#### Which of the following chains is a co-op?
+
+- [ ] Lands' End
+- [ ] L.L. Bean
+- [x] REI
+
+#### "How doers get more done" is the slogan of which retain chain?
+
+- [x] The Home Depot
+- [ ] Whole Foods
+- [ ] Wayfair
+
+#### What is the name of Amazon's premium membership program?
+
+- [ ] Amazon Optimus
+- [x] Amazon Prime
+- [ ] Amazon Megatron
+
+#### Rodeo Drive is a famous shopping area in which city?
+
+- [x] Beverly Hills
+- [ ] Rome
+- [ ] Copenhagen
