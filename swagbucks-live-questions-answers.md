@@ -93807,3 +93807,15 @@
 - [x] Beverly Hills
 - [ ] Rome
 - [ ] Copenhagen
+
+#### What children's game is played with two people and a loop of twine or string?
+
+- [ ] Button, Button, Who's Got The Button?
+- [x] Cat's Cradle
+- [ ] Spud
+
+#### In the Dr. Seuss book of the same name, what meal is Sam I Am trying to get the narrator to eat?
+
+- [ ] Beef Wellington
+- [ ] Chicken Enchiladas
+- [x] Green Eggs and Ham
