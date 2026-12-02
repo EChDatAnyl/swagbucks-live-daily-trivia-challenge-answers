@@ -93819,3 +93819,57 @@
 - [ ] Beef Wellington
 - [ ] Chicken Enchiladas
 - [x] Green Eggs and Ham
+
+#### WWE changed their name after a lawsuit by which charitable organization?
+
+- [x] World Wildlife Fund
+- [ ] Charity: Water
+- [ ] Kars4Kids
+
+#### Which WWE Superstar holds the record for most Make-A-Wishes granted?
+
+- [x] John Cena
+- [ ] Koko B Ware
+- [ ] Tito Santana
+
+#### Pink ribbons are worn to raise awareness for what diseases?
+
+- [ ] Malaria
+- [ ] Alzheimer's Disease
+- [x] Breast Cancer
+
+#### Which President created the Peace Corps?
+
+- [ ] Lyndon B. Johnson
+- [x] John F. Kennedy
+- [ ] Theodore Roosevelt
+
+#### In 2024, what "challenge" trend helped raise money to fight ALS?
+
+- [x] Ice Bucket Challenge
+- [ ] Cinnamon Challenge
+- [ ] Official Challenge
+
+#### What charity focuses on building homes for the underprivileged?
+
+- [ ] Greenpeace
+- [x] Habitat for Humanity
+- [ ] UNICEF
+
+#### Oxfam exists to battle what societal woe?
+
+- [ ] Pollution
+- [ ] Animal Cruelty
+- [x] Poverty
+
+#### Which non-profit organization's primary function is disaster relief?
+
+- [x] The American Red Cross
+- [ ] Toys for Tots
+- [ ] QuestBridge
+
+#### During which month do men raise awareness for men's health by growing out mustaches?
+
+- [ ] October
+- [ ] March
+- [x] November
