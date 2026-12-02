@@ -14538,7 +14538,7 @@
 - [x] Crime and Punishment
 - [ ] The Brothers Karamazov
 
-#### What do the 13 strips on the American flag represent?
+#### What do the 13 stripes on the American flag represent?
 
 - [x] The original 13 colonies
 - [ ] The first 13 amendments
@@ -93873,3 +93873,9 @@
 - [ ] October
 - [ ] March
 - [x] November
+
+#### The U.S. purchase of Alaska was an indirect result of which war?
+
+- [ ] U.S. Civil War
+- [ ] World War I
+- [x] Crimean War
