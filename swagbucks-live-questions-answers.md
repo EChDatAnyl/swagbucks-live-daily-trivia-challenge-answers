@@ -94005,3 +94005,27 @@
 - [ ] Biathlon
 - [ ] Freestyle
 - [x] Curling
+
+#### What band has two members with famously long beards?
+
+- [x] ZZ Top
+- [ ] The Eagles
+- [ ] Heart
+
+#### In 1974, who resigned the U.S. presidency?
+
+- [ ] Gerald Ford
+- [ ] Lyndon B. Johnson
+- [x] Richard Nixon
+
+#### In what 1971 sci-fi film would you encounter the language Nadsat?
+
+- [x] A Clockwork Orange
+- [ ] The Godfather
+- [ ] Easy Rider
+
+#### What is the longest Best Picture Oscar winner by runtime?
+
+- [ ] Lawrence of Arabia
+- [x] Gone With The Wind
+- [ ] Gandhi
