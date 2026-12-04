@@ -47275,7 +47275,7 @@
 - [ ] Firehouse Subs
 - [ ] Red Robin
 
-#### Which of the following museums can be found in Pairs, France?
+#### Which of the following museums can be found in Paris, France?
 
 - [ ] The Broad
 - [ ] Rijksmuseum
@@ -93879,3 +93879,129 @@
 - [ ] U.S. Civil War
 - [ ] World War I
 - [x] Crimean War
+
+#### During the holidays, what New York City landmark has a big tree lighting ceremony?
+
+- [ ] Statue of Liberty
+- [x] Rockefeller Center
+- [ ] Empire State Building
+
+#### The Louvre features a glass I.M. Pei design in what shape?
+
+- [x] Pyramid
+- [ ] Trapezoid
+- [ ] Egg
+
+#### What is the name of the royal residence in the heart of London?
+
+- [ ] Windsor Castle
+- [x] Buckingham Palace
+- [ ] Highclere Castle
+
+#### What U.S. city claims to be home to the "World's Crookedest Street"?
+
+- [ ] Boston
+- [ ] Miami
+- [x] San Francisco
+
+#### The Kremlin is a famous fortress in which city?
+
+- [x] Moscow
+- [ ] Bern
+- [ ] Florence
+
+#### Which of these famous places of worship is in Beijing, China?
+
+- [ ] Byodo-In Temple
+- [x] Temple of Heaven
+- [ ] Paro Taktsang
+
+#### Vatican City is actually a country. In which other country is it located?
+
+- [ ] Sweden
+- [ ] Ireland
+- [x] Italy
+
+#### Which U.S. State is home to the famous Corn Palace?
+
+- [ ] North Dakota
+- [x] South Dakota
+- [ ] Kansas
+
+#### Which Australian city is home to a famous waterfront opera house?
+
+- [ ] Adelaide
+- [ ] Melbourne
+- [x] Sydney
+
+#### What country is home to the Taj Mahal?
+
+- [x] India
+- [ ] Pakistan
+- [ ] Thailand
+
+#### Which of the following would you use to get a better look at the stars?
+
+- [x] Telescope
+- [ ] Microscope
+- [ ] Stethoscope
+
+#### On the traditional snowman, what are sticks used to create?
+
+- [ ] Eyes
+- [ ] Hat
+- [x] Arms
+
+#### What are the small bumps in a ski trail called?
+
+- [x] Moguls
+- [ ] Pimples
+- [ ] BBs
+
+#### What hot winter drink is typically garnished with marshmallows?
+
+- [ ] Apple Cider
+- [ ] Wassail
+- [x] Cocoa
+
+#### What two foods are used to teach people how to control speed and direction while skiing?
+
+- [ ] Taco and Pizza
+- [x] Pizza and French Fries
+- [ ] Dorito and Pretzel Sticks
+
+#### An offsides infraction in ice hockey involves crossing which line on the ice?
+
+- [ ] Center Line
+- [ ] Goal Crease
+- [x] Blue Line
+
+#### What position do you need to be in to make snow angels?
+
+- [x] Laying on your back
+- [ ] Doing a handstand
+- [ ] In a car
+
+#### In "Christmas Vacation", what does Clark Griswold put on his saucer sled to speed it up?
+
+- [ ] Motor Oil
+- [ ] Snot
+- [x] Kitchen Lubricant
+
+#### "Cool Runnings" is a 1993 movie about which Winter Olympics event?
+
+- [ ] Skeleton
+- [x] Bobsled
+- [ ] Ski Jump
+
+#### At a ski resort, what do you need to get to the top of ski runs?
+
+- [x] Lift ticket
+- [ ] Gumption
+- [ ] A good attitude
+
+#### What winter sport requires teammates with brooms?
+
+- [ ] Biathlon
+- [ ] Freestyle
+- [x] Curling
