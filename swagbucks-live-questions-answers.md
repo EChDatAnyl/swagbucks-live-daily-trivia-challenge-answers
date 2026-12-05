@@ -94029,3 +94029,15 @@
 - [ ] Lawrence of Arabia
 - [x] Gone With The Wind
 - [ ] Gandhi
+
+#### What is the term for an unidentified mass that washes up on the shore of a body of water?
+
+- [ ] Seamass
+- [ ] Washup
+- [x] Globster
+
+#### Walt Disney would often visit the Sherman Brothers to ask for a performance of what song?
+
+- [ ] Great Big Beautiful Tomorrow
+- [ ] When You Wish Upon A Star
+- [x] Feed The Birds
