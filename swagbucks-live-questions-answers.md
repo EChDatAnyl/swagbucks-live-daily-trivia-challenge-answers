@@ -94041,3 +94041,15 @@
 - [ ] Great Big Beautiful Tomorrow
 - [ ] When You Wish Upon A Star
 - [x] Feed The Birds
+
+#### In the film of the same name, what path does Dorothy have to follow to get to the Wizard of Oz?
+
+- [ ] The Purple Highway
+- [ ] Electric Avenue
+- [x] The Yellow Brick Road
+
+#### Based on the meaning of their name, which ancient group would most likely be fans of the A's?
+
+- [x] Druids
+- [ ] Visigoths
+- [ ] Troubadours
