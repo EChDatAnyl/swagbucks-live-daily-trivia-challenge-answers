@@ -61691,7 +61691,7 @@
 
 #### After her relationship with Julius Caesar, who did Cleopatra marry?
 
-- [x] Mark Anthony
+- [x] Mark Antony
 - [ ] Marcus Aurelius
 - [ ] Mark Hamill
 
@@ -94053,3 +94053,75 @@
 - [x] Druids
 - [ ] Visigoths
 - [ ] Troubadours
+
+#### Which of these is NOT a Cryptid?
+
+- [ ] Mogollon Monster
+- [x] Piltdown Man
+- [ ] Ebu Gogo
+
+#### Who wrote and starred in "Knocked Up", "Superbad", and "Pineapple Express"?
+
+- [x] Seth Rogen
+- [ ] Jason Segel
+- [ ] Jay Baruchel
+
+#### The musical "Jersey Boys" is about the rise and fall of what 1960s group?
+
+- [x] The Four Seasons
+- [ ] The Beatles
+- [ ] The Temptations
+
+#### Where did Dim Sum originated?
+
+- [ ] Italy
+- [ ] France
+- [x] China
+
+#### Which continent contains the most countries?
+
+- [ ] North America
+- [x] Africa
+- [ ] Australia
+
+#### Julius Caesar and Mark Antony were both lovers of what female ruler?
+
+- [ ] Catherine the Great
+- [ ] Queen Victoria
+- [x] Cleopatra
+
+#### According to Lao Tzu, "A journey of a thousand miles begins with" what?
+
+- [x] A Single Step
+- [ ] A Starter Pistol
+- [ ] Jazz Hands
+
+#### In the novel "Don Quixote", what structures does Don Quixote believe are giants?
+
+- [ ] Libraries
+- [ ] Barnes
+- [x] Windmills
+
+#### What insect can live up to a week without its head?
+
+- [x] Cockroach
+- [ ] Ant
+- [ ] Spider
+
+ #### Which action star headlined the original "Predator" movie?
+
+- [ ] Jean-Claude Van Damme
+- [ ] Sylvester Stallone
+- [x] Arnold Schwarzenegger
+
+#### In the holiday song "Good King Wenceslas", what feast is mentioned in the lyrics?
+
+- [ ] Thanksgiving
+- [x] The Feast of Stephen
+- [ ] The Last Supper
+
+#### "Pawn Stars" is a reality show about a pawn shop in what city?
+
+- [x] Las Vegas
+- [ ] Tucson
+- [ ] Seattle
