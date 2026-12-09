@@ -94125,3 +94125,63 @@
 - [x] Las Vegas
 - [ ] Tucson
 - [ ] Seattle
+
+#### I just want you for my own; More than you could ever know; Make my wish come true...
+
+- [ ] What Child Is This
+- [ ] David Danced
+- [x] All I Want For Christmas Is You
+
+#### Man, it doesn't show signs of stoppin' - And I've brought me some corn for poppin'. The lights are turned way down low...
+
+- [x] Let It Snow! Let It Snow! Let It Snow!
+- [ ] Christmas Shoes
+- [ ] Here We Come A-wassailing
+
+#### Santa, cutie, and fill my stocking with a duplex, and checks; Sign your 'X' on the line...
+
+- [ ] White Winter Hymnal
+- [x] Santa Baby
+- [ ] Mary Did You Know
+
+#### You can say there's no such thing as Santa; But a for me and Grandpa, we believe...
+
+- [ ] I Want A Hippopotamus For Christmas
+- [ ] Merry Christmas, Darling
+- [x] Grandma Got Run Over by a Reindeer
+
+#### Fireside is blazing bright; We're caroling through the night..
+
+- [ ] This Christmas
+- [ ] Please Come Home For Christmas
+- [x] Christmas Canon
+
+#### Giddy-up jingle horse, pick up your feet; Jingle around the clock, mix and a-mingle in the jinglin' feet...
+
+- [ ] Jingle Bells
+- [ ] Jingle Bell Rock
+- [ ] Carol of the Bells
+
+#### So hoop-de-doo and dickory dock, and don't forget to hang up your sock...
+
+- [ ] Sleigh Ride
+- [ ] Underneath The Tree
+- [x] Happy Holiday/The Holiday Season
+
+#### Once bitten and twice shy; I keep my distance, but you still catch my eye. Tell me baby, do you recognize me?
+
+- [ ] Frosty the Snowman
+- [x] Last Christmas
+- [ ] Mistletoe
+
+#### The mood is right; The spirit's up. We're here tonight, and that's enough...
+
+- [x] Wonderful Christmastime
+- [ ] Winter Wonderland
+- [ ] Mary, Did You Know?
+
+#### The three words that best describe you are as follows. and I quote: "Stink, stank, stunk"...
+
+- [ ] Hallelujah
+- [ ] Christmastime is Here
+- [x] You're A Mean One, Mr. Grinch
