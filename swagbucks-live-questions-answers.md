@@ -94329,3 +94329,21 @@
 - [ ] Ringo Starr
 - [x] Paul McCartney
 - [ ] George Harrison
+
+#### What words are closest to the definition of a menagerie?
+
+- [ ] Glass Furniture
+- [ ] Shiny Tunnel
+- [x] Animal Exhibition
+
+#### What former actor won the U.S. Presidential election of 1980?
+
+- [ ] John Wayne
+- [ ] Clint Eastwood
+- [x] Ronald Reagan
+
+#### Cheddar is the type of:
+
+- [ ] Coffee
+- [ ] Steak
+- [x] Cheese
