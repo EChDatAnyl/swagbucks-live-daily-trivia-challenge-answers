@@ -94185,3 +94185,147 @@
 - [ ] Hallelujah
 - [ ] Christmastime is Here
 - [x] You're A Mean One, Mr. Grinch
+
+#### Which of the following creatures does not sleep?
+
+- [x] Bullfrog
+- [ ] Fruit Fly
+- [ ] Whale
+
+#### What type of being is Legolas?
+
+- [ ] Dwarf
+- [x] Elf
+- [ ] Gnome
+
+#### Keep the change, ya filthy animal.
+
+- [x] Home Alone
+- [ ] Christmas with the Kranks
+- [ ] Die Hard
+
+#### The thing about trains... it doesn't matter where they're going. What matters is deciding to get on.
+
+- [ ] How The Grinch Stole Christmas
+- [x] The Polar Express
+- [ ] The Happiest Season
+
+#### You'll shoot your eye out, kid.
+
+- [x] A Christmas Story
+- [ ] 8-Bit Christmas
+- [ ] The Shop Around The Corner
+
+#### Never be afraid when people can't see what you see. Only be afraid if you no longer see it.
+
+- [ ] Santa Claus: The Movie
+- [ ] Jingle All The Way
+- [x] Jingle Jangle: A Christmas Story
+
+#### WORSE? How could things get any worse? Take a look around here, Ellen. We're at the threshold of hell.
+
+- [x] National Lampoon's Christmas Vacation
+- [ ] The Holdovers
+- [ ] Little Women
+
+#### What do you want? You want the moon? Just say the word and I'll throw a lasso around it and pull it down.
+
+- [ ] A Christmas Tale
+- [ ] Happiest Season
+- [x] It's A Wonderful Life
+
+#### The best way to spread Christmas cheer is singing loud for all to hear.
+
+- [x] Elf
+- [ ] Silent Night, Deadly Night
+- [ ] A Muppet Family Christmas
+
+#### It's Christmas Eve and we are going to go celebrate being young and being alive.
+
+- [ ] White Christmas
+- [ ] A Christmas Carol
+- [x] The Holiday
+
+#### Faith is believing in things when common sense tells you not to.
+
+- [ ] The Preacher's Wife
+- [x] Miracle on 34th Street
+- [ ] Klaus
+
+#### If you look for it, I've got a sneaky feeling you'll find that love is actually all around.
+
+- [x] Love, Actually
+- [ ] Carol
+- [ ] Arthur Christmas
+
+#### In what State was the song Dixie written?
+
+- [ ] Virginia
+- [ ] South Carolina
+- [x] New York
+
+#### Who played 007 in the first five James Bond feature films?
+
+- [x] Sean Connery
+- [ ] Cary Grant
+- [ ] Peter Lawford
+
+#### What toy line is known for tufts of colorful hair?
+
+- [ ] Rubik's Cube
+- [x] Troll Dolls
+- [ ] Koosh
+
+#### Who is credited with the theory of evolution?
+
+- [ ] Aristotie
+- [ ] Gregor Mendel
+- [x] Charles Darwin
+
+#### Ansel Adams is known for what artistic medium?
+
+- [x] Photography
+- [ ] Calligraphy
+- [ ] Sculpting
+
+#### What year were chicken nuggets first developed?
+
+- [ ] 1904
+- [x] 1963
+- [ ] 1871
+
+#### How many major ice ages has Earth experienced?
+
+- [x] Five
+- [ ] Ten
+- [ ] Twenty
+
+#### In "The Wizard of Oz", what are the magic words to send Dorothy back to Kansas?
+
+- [ ] I gotta get out of here
+- [x] There's no place like home
+- [ ] Bye Felicia
+
+#### Pastafarians pray to which deity?
+
+- [ ] The Duke of Edinburgh
+- [ ] Jeff Lebowski
+- [x] The Flying Spaghetti Monster
+
+#### Novelist Patricia Highsmith kept what odd creatures as pets?
+
+- [x] Snails
+- [ ] Sea Monkeys
+- [ ] Rats
+
+#### Poppin' Fresh the Doughboy is the mascot for which food brand?
+
+- [ ] Duncan Hines
+- [ ] Mrs. Fields
+- [x] Pillsbury
+
+#### Who was the primary bass player for The Beatles?
+
+- [ ] Ringo Starr
+- [x] Paul McCartney
+- [ ] George Harrison
