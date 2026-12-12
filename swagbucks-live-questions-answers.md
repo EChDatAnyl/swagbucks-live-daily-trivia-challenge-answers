@@ -94347,3 +94347,15 @@
 - [ ] Coffee
 - [ ] Steak
 - [x] Cheese
+
+#### In 2000, what was the only US state to still have a max speed limit of 55-mph?
+
+- [ ] Rhode Island
+- [x] Hawaii
+- [ ] Maine
+
+#### Where do Care Bears have their special badges?
+
+- [ ] On their heads
+- [ ] On their backs
+- [x] On their bellies
