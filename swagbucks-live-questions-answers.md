@@ -94371,3 +94371,69 @@
 - [ ] Los Angeles
 - [x] San Francisco
 - [ ] Bakersfield
+
+#### Rogue One and Solo are both films from what series?
+
+- [ ] Star Trek
+- [x] Star Wars
+- [ ] Indiana Jones
+
+#### What is the standard flavor for Candy Canes?
+
+- [ ] Beef
+- [x] Peppermint
+- [ ] Orange
+
+#### Haricots verts is another term for what side dish?
+
+- [ ] Broccoli
+- [ ] Collard Greens
+- [x] Green Beans
+
+#### Yorkshire pudding is a popular holiday dish in what country?
+
+- [ ] Mexico
+- [x] England
+- [ ] Denmark
+
+#### What holiday side dish is commonly served "candied"?
+
+- [x] Yams
+- [ ] Lettuce
+- [ ] Ice Cubes
+
+#### What is Wassail?
+
+- [ ] A Type of Bacon
+- [ ] A Chocolate Bar
+- [x] A Drink
+
+#### During the holidays, people commonly use gingerbread cookies to build what structures?
+
+- [x] Houses
+- [ ] Boats
+- [ ] Shoes
+
+#### What Scottish company is famous for its shortbread cookies?
+
+- [x] Walker's
+- [ ] Arnott's
+- [ ] Turnock's
+
+#### What fried potato pancakes are a staple food during Hanukkah?
+
+- [ ] Sufganiyot
+- [ ] Kugel
+- [x] Latkes
+
+#### What food is left out for Santa on Christmas eve?
+
+- [x] Cookies
+- [ ] A whole roast duck
+- [ ] Parsnips
+
+#### Planettone is a Christmas bread that comes from which country?
+
+- [x] Italy
+- [ ] Russia
+- [ ] Cuba
