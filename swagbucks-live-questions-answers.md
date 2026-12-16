@@ -3764,8 +3764,8 @@
 
 #### When playing dreidel, which letter forces you to put money in the pot?
 
-- [x] Shin
-- [ ] Gimel
+- [ ] Shin
+- [x] Gimel
 - [ ] Hey
 
 #### Which of these characters was played by Tom Hanks?
@@ -94437,3 +94437,75 @@
 - [x] Italy
 - [ ] Russia
 - [ ] Cuba
+
+#### Which of the following was NOT a color of Heinz EZ-Squirt Ketchup?
+
+- [ ] Totally Teal
+- [x] Mega Magenta
+- [ ] Funky Purple
+
+#### The first labor strike in history affected the manufacturing of what?
+
+- [ ] Shoes
+- [ ] Crops
+- [x] Tombs
+
+#### What scene is typically depicted in front of homes and churches during Christmas?
+
+- [x] Nativity
+- [ ] Iverson Crosses Up Jordan
+- [ ] Down Goes Frazier
+
+#### What song is traditionally used to ring in the new year?
+
+- [ ] Here I Go Again
+- [x] Auld Lang Syne
+- [ ] Tubthumping
+
+#### Carolers go door-to-door during the holidays doing what?
+
+- [ ] Improv
+- [ ] Vomiting
+- [x] Singing
+
+#### In the UK, what holiday immediately follows Christmas?
+
+- [x] Boxing
+- [ ] Wrestling Day
+- [ ] Slapping Day
+
+#### During Hanukkah, what is the name of the candle used to light all the others?
+
+- [ ] Menorah
+- [ ] Ganas
+- [x] Shamash
+
+#### When two people are caught under hanging mistletoe, what are they supposed to do?
+
+- [x] Kiss
+- [ ] Fight
+- [ ] Nap
+
+#### Which of these Christmas cookies is NOT one of the common shapes?
+
+- [ ] Star
+- [ ] Tree
+- [x] Flying V Guitar
+
+#### When you playing dreidel, what do you need to spin to take the whole pot?
+
+- [ ] Hey
+- [x] Gimel
+- [ ] Shin
+
+#### What December non-religious holiday celebrates Africa-American and Pan-African heritage, family, and community?
+
+- [ ] St. Lucia Day
+- [ ] Bodhi Day
+- [x] Kwanzaa
+
+#### What name is given to the day of the year in the Northern Hemisphere with the least sunlight?
+
+- [x] Winter Solstice
+- [ ] World Computer Literacy Day
+- [ ] Barkorka
