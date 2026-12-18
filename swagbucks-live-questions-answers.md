@@ -94509,3 +94509,147 @@
 - [x] Winter Solstice
 - [ ] World Computer Literacy Day
 - [ ] Barkorka
+
+#### What streaming company started out as a DVD rental-by-mail service?
+
+- [ ] Disney+
+- [x] Netflix
+- [ ] Hulu
+
+#### The Civic, Accord, and CR-V are made by what auto manufacturer?
+
+- [x] Honda
+- [ ] GM
+- [ ] Chevrolet
+
+#### The city of Mumbai can be found in what country?
+
+- [ ] Egypt
+- [x] India
+- [ ] Russia
+
+#### Which of these stores, often found in malls, specializes in food gift baskets?
+
+- [x] Hickory Farms
+- [ ] Foot Locker
+- [ ] Banana Republic
+
+#### A popular recent holiday gift has been a "bomb" that turns hot milk or water into what delicious drink?
+
+- [ ] Martini
+- [x] Hot Chocolate
+- [ ] Orange Julius
+
+#### Tickle Me Elmo was the hottest holiday gift during which year?
+
+- [ ] 1944
+- [ ] 1970
+- [x] 1996
+
+#### Debuting as the must-have video game system of 1991, what was the original U.S. retail price of the Super Nintendo?
+
+- [x] $199
+- [ ] $249
+- [ ] $399
+
+#### What do you need to add to a Slip 'N Slide for it to work?
+
+- [ ] Concrete
+- [ ] Dirt
+- [x] Water
+
+#### Gary Ross Dahl is the person behind what fad gift, which peaked in 1975?
+
+- [ ] Mood Rock
+- [x] Pet Rock
+- [ ] Nerf Football
+
+#### Don't pass Go! What board game was the top-selling gift of 1937?
+
+- [ ] Boggle
+- [ ] Life
+- [x] Monopoly
+
+#### After being the top-selling toy of 1963, what accessory was added to the Easy Bake oven in 1964?
+
+- [x] Easy-Pop Corn Popper
+- [ ] Easy-Bake Candy-Bar Set
+- [ ] Brand-name mixes
+
+#### What store, where you make your own stuffed animals, became popular with holiday shoppers in the 2000s?
+
+- [ ] Things Remembered
+- [x] Build-A-Bear Workshop
+- [ ] The Wall
+
+#### What hit movie's action figures were the hottest-selling toys of 1978?
+
+- [x] Star Wars
+- [ ] Rocky
+- [ ] The Godfather Part II
+
+#### What 80s candy brand had commercials where people got crushed by giant pieces of fruit?
+
+- [ ] Sour Patch Kids
+- [ ] Trollis
+- [x] Bonkers
+
+#### What clothing item brings Frosty the Snowman to life in the song and TV special?
+
+- [ ] Glove
+- [x] Silk Hat
+- [ ] Eye Patch
+
+#### Who played George Bailey in "It's A Wonderful Life"?
+
+- [x] Jimmy Stewart
+- [ ] Cary Grant
+- [ ] John Wayne
+
+#### Who is the little Who that catches the Grinch stealing Christmas from Whoville?
+
+- [ ] Sallie Mae Who
+- [x] Cindy Lou Who
+- [ ] Doctor Who
+
+#### On one holiday episode of "Friends", Chandler dresses as Santa. What does Ross dress up as?
+
+- [ ] Superman
+- [ ] Hugsy The Penguin
+- [x] The Holiday Armadillo
+
+#### In "A Charlie Brown Christmas", what book of the King James bible does Linus quote?
+
+- [ ] Matthew
+- [x] Luke
+- [ ] John
+
+#### In "Elf", Buddy always has a small bottle of what substance tucked in is sleeve?
+
+- [x] Maple Syrup
+- [ ] Coffee
+- [ ] Whiskey
+
+#### In which State does "A Christmas Story" take place?
+
+- [ ] Illinois
+- [x] Indiana
+- [ ] Michigan
+
+#### In "Christmas Vacation", what does Clark get a subscription to in lieu of his annual bonus?
+
+- [ ] Fruit of the Month Club
+- [ ] Columbia House
+- [x] Jelly of the Month Club
+
+#### In "Home Alone", Kate McAllister gets back home by hitching a ride with what kind of band?
+
+- [x] Polka
+- [ ] R&B
+- [ ] Heavy Metal
+
+#### In "The Nightmare Before Christmas", Jack Skellington is the Pumpkin King of what town?
+
+- [ ] Christmas Town
+- [ ] Easter Town
+- [x] Halloween Town
