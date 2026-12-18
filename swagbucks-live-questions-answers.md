@@ -94653,3 +94653,27 @@
 - [ ] Christmas Town
 - [ ] Easter Town
 - [x] Halloween Town
+
+#### In "Thunderball", James Bond was searching for what kind of airplane?
+
+- [ ] 707
+- [x] Vulcan
+- [ ] B-52
+
+#### Before it was celebrated nationally, which university celebrated a Black History Month in 1970?
+
+- [ ] Hampton University
+- [x] Ken State University
+- [ ] Tennessee State University
+
+#### Who hosted the 2024 Oscars?
+
+- [ ] Chevy Chase
+- [ ] Steve Martin
+- [x] Jimmy Kimmel
+
+#### What is the name of Mario's brother?
+
+- [ ] Koopa
+- [ ] Princess Peach
+- [x] Luigi
