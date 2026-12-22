@@ -94677,3 +94677,39 @@
 - [ ] Koopa
 - [ ] Princess Peach
 - [x] Luigi
+
+#### What fast food chain is the home of the Frosty?
+
+- [ ] In & Out
+- [ ] Smashburger
+- [x] Wendy's
+
+#### Which child of a Beatle has become a famous fashion designer?
+
+- [ ] Dhani Harrison
+- [ ] Julian Lennon
+- [x] Stella McCartney
+
+#### Who wrote the hit song "I Write the Songs?"
+
+- [ ] Barry Manllow
+- [x] Bruce Johnston
+- [ ] David Cassidy
+
+#### In the world of Harry Potter, what is the name of the American wizarding school?
+
+- [ ] Hogwarts
+- [x] Ivermorny
+- [ ] Gryffindor
+
+#### Before the Star Spangled Banner, what was the first de facto national anthem of the United States?
+
+- [ ] Hail Columbia
+- [ ] Yankee Doodle
+- [ ] Battle Hymn of the Republic
+
+#### Equestrian is a word that refers to what?
+
+- [ ] Car racing
+- [ ] Bass fishing
+- [x] Horse riding
