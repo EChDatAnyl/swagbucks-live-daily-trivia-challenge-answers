@@ -94713,3 +94713,21 @@
 - [ ] Car racing
 - [ ] Bass fishing
 - [x] Horse riding
+
+#### On "The Big Bang Theory", what was Sheldon's catchphrase?
+
+- [ ] Nailed It!
+- [x] Bazinga!
+- [ ] Shazam!
+
+#### How many dimples does the average golf ball have?
+
+- [ ] 1
+- [ ] 50
+- [x] 336
+
+#### According to BechdelTest.com, which of the following movies dos NOT pass the test?
+
+- [ ] The Last Sharknado: It's About Time
+- [ ] The SpongeBob SquarePants Movie
+- [x] Mr. Bean's Holiday
