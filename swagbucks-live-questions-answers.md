@@ -94731,3 +94731,15 @@
 - [ ] The Last Sharknado: It's About Time
 - [ ] The SpongeBob SquarePants Movie
 - [x] Mr. Bean's Holiday
+
+#### The term "Mega-tsunami" was the first used to categorize a tsunami in which bay?
+
+- [ ] Boundary Bay
+- [x] Lituya Bay
+- [ ] Monterey Bay
+
+#### Complete this Sir Mix-A-Lot song title: "Baby Got..."
+
+- [x] Back
+- [ ] Bills
+- [ ] Blank
