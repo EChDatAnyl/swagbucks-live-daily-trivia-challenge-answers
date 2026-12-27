@@ -94743,3 +94743,21 @@
 - [x] Back
 - [ ] Bills
 - [ ] Blank
+
+#### In 1955, the Nelson Knitting Co. was awarded the patent to make stuffed monkeys made from what item of clothing?
+
+- [ ] Hats
+- [x] Socks
+- [ ] Gloves
+
+#### Which two States don't observe Daylight Savings Time?
+
+- [ ] Alaska and Arizona
+- [x] Hawaii and Arizona
+- [ ] Alaska and Hawaii
+
+#### Which kind of ball contains "dimples"?
+
+- [x] Golf ball
+- [ ] Soccer ball
+- [ ] Football
