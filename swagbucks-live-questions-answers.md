@@ -94761,3 +94761,21 @@
 - [x] Golf ball
 - [ ] Soccer ball
 - [ ] Football
+
+#### What did Dumbo believe he needed to fly?
+
+- [ ] An airplane
+- [x] A feather
+- [ ] Peanuts
+
+#### When a solar eclipse happens, what is blocking the sun?
+
+- [ ] Mars
+- [ ] A tree
+- [x] The moon
+
+#### In the U.S., what day of the week is Thanksgiving celebrated?
+
+- [ ] Sunday
+- [x] Thursday
+- [ ] Tuesday
