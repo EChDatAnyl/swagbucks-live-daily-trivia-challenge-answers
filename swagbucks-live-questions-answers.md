@@ -91588,7 +91588,7 @@
 - [x] The Man of a Thousand Faces
 - [ ] The Man of Zero Faces
 
-#### What is  the term for giving 10% of your income to a charity or religious organization?
+#### What is the term for giving 10% of your income to a charity or religious organization?
 
 - [x] Tithing
 - [ ] Conregating
@@ -94779,3 +94779,45 @@
 - [ ] Sunday
 - [x] Thursday
 - [ ] Tuesday
+
+#### Laika the Dog was the first animal to do what?
+
+- [x] Orbit the Earth
+- [ ] Drive a car
+- [ ] Smoke a pipe
+
+#### Which of these Buck Owens singles hit #1 on the Billboard Country charts first?
+
+- [ ] Buckaroo
+- [ ] Waitin' In Your Welfare Line
+- [x] Before You Go
+
+#### Which of the following shows was NOT written by Arthur Miller?
+
+- [ ] Death of a Salesman
+- [x] Phantom of the Opera
+- [ ] All My Sons
+
+#### Who is entombed in Grant's Tomb?
+
+- [ ] Hugh Grant
+- [ ] A Grant from the Pew Foundation
+- [x] Ulysses S. Grant
+
+#### What toy line spawned a black market that led to a St. Louis couple's arrest?
+
+- [x] Beanie Babies
+- [ ] Cabbage Patch Kids
+- [ ] Tickle Me Elmo
+
+#### Which of the following attractions is a roller coaster?
+
+- [x] Space Mountain
+- [ ] Star Tours
+- [ ] Smuggler's Run
+
+#### Annie Leibovitz, Herb Ritts and Ansel Adams are all known for their work in what medium?
+
+- [ ] Papier Mache
+- [x] Photography
+- [ ] Knitting
