@@ -94821,3 +94821,15 @@
 - [ ] Papier Mache
 - [x] Photography
 - [ ] Knitting
+
+#### What is the Lannister's official family motto?
+
+- [ ] A Lannister always pays his debts
+- [x] Hear me roar
+- [ ] Always to glory
+
+#### Who stepped down as CEO of Hewlett-Packard in early 2018?
+
+- [x] Meg hitman
+- [ ] Mary T. Bara
+- [ ] Ginni Rometty
